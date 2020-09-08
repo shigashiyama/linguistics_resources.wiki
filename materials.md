@@ -3,8 +3,10 @@
 ### 学会
 - 言語系学会連合  
   http://www.nacos.com/gengoren/
+- 日本近代語研究会  
+  http://kindaigo.org/
 
-### 論文・雑誌
+### 論文・雑誌等
 - 日本言語学会 学会誌「言語研究」  
   http://www.ls-japan.org/modules/documents/index.php?cat_id=23
 - 日本語学会 機関紙「日本語の研究」  
@@ -13,6 +15,15 @@
   http://www.psj.gr.jp/jpn/publication
 - 計量国語学会 機関紙「計量国語学」  
   http://www.math-ling.org/#doc2
+- 日本認知言語学会大会論文集  
+  https://www.jcla.jp/  
+  http://www.2jcla.jp/
+- 社会言語科学会 学会誌「社会言語科学」  
+  http://www.jass.ne.jp/another/?cat=3
+- 日本通訳翻訳学会 学会誌「通訳翻訳研究」  
+  http://jaits.jpn.org/home/archive.html  
+  日本通訳翻訳学会 「通訳翻訳研究への招待」  
+  http://honyakukenkyu.sakura.ne.jp/archive.html
 - 明治書院 雑誌「日本語学」（有料）  
   https://www.meijishoin.co.jp/news/n3305.html
 - 開拓社 定期刊行物（有料）  
@@ -26,5 +37,9 @@
   https://www.ninjal.ac.jp/publication/catalogue/bunruigoihyo_2ed/
 
 ### その他資料
+- 国立国語研究所報告 ほか，国立国語研究所  
+  https://repository.ninjal.ac.jp/index.php?action=repository_view_main_item_snippet&index_id=98&pn=1&count=20&order=17&lang=japanese&page_id=13&block_id=21
 - 国語施策年表，文化庁  
   https://www.bunka.go.jp/kokugo_nihongo/sisaku/joho/joho/sisaku/nenpyo/index.html
+- 中国語音節表記ガイドライン  
+  http://cn.heibonsha.co.jp/
