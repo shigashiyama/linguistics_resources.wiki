@@ -1,1 +1,1 @@
-Welcome to the linguistics_resources wiki!
+- [[日本語学・言語学資料|materials]]
