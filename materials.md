@@ -3,8 +3,14 @@
 ### 学会
 - 言語系学会連合  
   http://www.nacos.com/gengoren/
+
+#### 研究会
+- 現代日本語研究会  
+  http://gendainihongo.net/
 - 日本近代語研究会  
   http://kindaigo.org/
+- 文字研究会  
+  https://sites.google.com/site/mojiken/home
 
 ### 論文・雑誌等
 - 日本言語学会 学会誌「言語研究」  
@@ -35,6 +41,10 @@
   https://www.ninjal.ac.jp/database/
 - 分類語彙表－増補改訂版，国立国語研究所  
   https://www.ninjal.ac.jp/publication/catalogue/bunruigoihyo_2ed/
+- 国語研変体仮名字形データベース  
+  https://cid.ninjal.ac.jp/hentaiganaDB/index.html
+- 人文学オープンデータ共同利用センター データセット一覧  
+  http://codh.rois.ac.jp/dataset/
 
 ### その他資料
 - 国立国語研究所報告 ほか，国立国語研究所  
