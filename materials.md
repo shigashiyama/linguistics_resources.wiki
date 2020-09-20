@@ -11,6 +11,12 @@
   http://kindaigo.org/
 - 文字研究会  
   https://sites.google.com/site/mojiken/home
+- 語彙研究会  
+  http://www.aichi-gakuin.ac.jp/~goi-ken/
+
+#### その他
+- 東京言語研究所  
+  https://www.tokyo-gengo.gr.jp/
 
 ### 論文・雑誌等
 - 日本言語学会 学会誌「言語研究」  
