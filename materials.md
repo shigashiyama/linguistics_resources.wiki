@@ -13,6 +13,8 @@
   https://sites.google.com/site/mojiken/home
 - 語彙研究会  
   http://www.aichi-gakuin.ac.jp/~goi-ken/
+- 日本方言研究会  
+  http://dialectology-jp.org/
 
 #### その他
 - 東京言語研究所  
@@ -30,6 +32,8 @@
 - 日本認知言語学会大会論文集  
   https://www.jcla.jp/  
   http://www.2jcla.jp/
+- 日本語用論学会 大会発表論文集  
+  http://pragmatics.gr.jp/conference_info/proceedings.html
 - 社会言語科学会 学会誌「社会言語科学」  
   http://www.jass.ne.jp/another/?cat=3
 - 日本通訳翻訳学会 学会誌「通訳翻訳研究」  
@@ -41,6 +45,8 @@
 - 開拓社 定期刊行物（有料）  
   音韻研究 / 語用論研究 / 認知言語学研究 ほか  
   http://www.kaitakusha.co.jp/book/professional_period.html
+- 公益財団法人日本のローマ字社 ことばと文字（有料）  
+  http://www.age.ne.jp/x/nrs/
 
 ### 言語資源
 - 国立国語研究所 データベース  
