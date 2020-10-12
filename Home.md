@@ -1,1 +1,2 @@
-- [[日本語学・言語学資料|materials]]
+- [[日本語学・言語学 資料|materials_jling]]
+- [[通訳翻訳研究 資料|materials_trans]]
