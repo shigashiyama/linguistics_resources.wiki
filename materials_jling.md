@@ -36,10 +36,6 @@
   http://pragmatics.gr.jp/conference_info/proceedings.html
 - 社会言語科学会 学会誌「社会言語科学」  
   http://www.jass.ne.jp/another/?cat=3
-- 日本通訳翻訳学会 学会誌「通訳翻訳研究」  
-  http://jaits.jpn.org/home/archive.html  
-  日本通訳翻訳学会 「通訳翻訳研究への招待」  
-  http://honyakukenkyu.sakura.ne.jp/archive.html
 - 明治書院 雑誌「日本語学」（有料）  
   https://www.meijishoin.co.jp/news/n3305.html
 - 開拓社 定期刊行物（有料）  
