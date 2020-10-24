@@ -9,12 +9,14 @@
   http://gendainihongo.net/
 - 日本近代語研究会  
   http://kindaigo.org/
+- 日本方言研究会  
+  http://dialectology-jp.org/
 - 文字研究会  
   https://sites.google.com/site/mojiken/home
 - 語彙研究会  
   http://www.aichi-gakuin.ac.jp/~goi-ken/
-- 日本方言研究会  
-  http://dialectology-jp.org/
+- メディアとことば研究会  
+  http://www.hituzi.co.jp/kenkyukai/media-kotoba.html
 
 #### その他
 - 東京言語研究所  
