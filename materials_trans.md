@@ -21,6 +21,8 @@
   http://honyakukenkyu.sakura.ne.jp/archive.html
 - AAMTジャーナル「機械翻訳」  
   https://aamt.info/act/journal/
+- イカロス出版「通訳・翻訳ジャーナル」  
+  https://tsuhon.jp/aboutus
 - NIPTA「日本知的財産翻訳ジャーナル」(有料)  
   https://www.nipta.org/Journal_J.html
 
