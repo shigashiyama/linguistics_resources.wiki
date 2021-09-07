@@ -55,6 +55,8 @@
   https://cid.ninjal.ac.jp/hentaiganaDB/index.html
 - 人文学オープンデータ共同利用センター データセット一覧  
   http://codh.rois.ac.jp/dataset/
+- 日琉諸方言終助詞（文末助詞、文末詞）文献リスト  
+  https://researchmap.jp/multidatabases/multidatabase_contents/detail/267410/2f3bec279688a5f45f815a261da122b3?frame_id=500891&avatar-edit
 
 ### その他資料
 - 国立国語研究所報告 ほか，国立国語研究所  
